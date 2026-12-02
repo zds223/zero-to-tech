@@ -30,10 +30,10 @@ export default function RootLayout({ children }) {
           </div>
         </div>
         
-        <script>
+        <script
           async
           src="https://hm.baidu.com/hm.js?1e7b769766d91ca0b4d56a6436638190"
-        </script>
+        ></script>
       </body>
     </html>
   );
