@@ -38,7 +38,7 @@ export default function RootLayout({ children }) {
               var _hmt = _hmt || [];
               (function() {
                 var hm = document.createElement("script");
-                hm.src = "https://hm.baidu.com/hm.js?你的站点ID";
+                hm.src = "https://hm.baidu.com/hm.js?1e7b769766d91ca0b4d56a6436638190";
                 var s = document.getElementsByTagName("script")[0];
                 s.parentNode.insertBefore(hm, s);
               })();
