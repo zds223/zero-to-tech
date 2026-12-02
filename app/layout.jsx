@@ -5,7 +5,7 @@
 //   - 4.4 main.jsx 里那 8 行 import CSS，原样搬到这里（顺序不变）。
 // 注意：导航条 Nav 不在这儿，它在每一页的 hero 里（HomeView / TextLabView 各放一份），
 // 这样整页布局和 4.4 完全一致。
-import Script from "next/script";
+
 import "../css/reset.css";
 import "../css/variables.css";
 import "../css/layout.css";
@@ -30,21 +30,10 @@ export default function RootLayout({ children }) {
           </div>
         </div>
         
-        <Script
-          id="baidu-tongji"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              var _hmt = _hmt || [];
-              (function() {
-                var hm = document.createElement("script");
-                hm.src = "https://hm.baidu.com/hm.js?1e7b769766d91ca0b4d56a6436638190";
-                var s = document.getElementsByTagName("script")[0];
-                s.parentNode.insertBefore(hm, s);
-              })();
-            `,
-          }}
-        />
+        <script>
+          async
+          src="https://hm.baidu.com/hm.js?1e7b769766d91ca0b4d56a6436638190"
+        </script>
       </body>
     </html>
   );
